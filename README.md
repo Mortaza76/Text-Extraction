@@ -217,6 +217,4 @@ All documents are treated as sensitive personal data:
 
 ---
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is free to use and explore, dm me on my website Mortaza76.github.io for collaboration or any queries I might be able to entertain.
