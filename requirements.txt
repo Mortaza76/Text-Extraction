@@ -1,0 +1,35 @@
+# Core dependencies
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# PDF processing
+pdf2image==1.16.3
+PyPDF2==3.0.1
+
+# Image processing
+opencv-python<=4.6.0.66
+Pillow==10.0.1
+numpy==1.24.3
+
+# OCR engines
+paddleocr==2.7.0
+paddlepaddle==2.6.0
+easyocr==1.7.1
+pytesseract==0.3.10
+
+# NLP processing
+spacy==3.7.2
+transformers==4.35.0
+torch==2.1.0
+
+# Image super resolution
+basicsr==1.4.2
+
+# Utilities
+requests==2.31.0
+pydantic==2.4.2
+python-dotenv==1.0.0
+
+# For model serving
+onnxruntime==1.16.0
